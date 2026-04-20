@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>OJT Hours Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>OJT Hours Tracker</h2>
+
+<button class="reset-btn" onclick="resetSetup()">Reset Required Hours</button>
+
+<form id="form">
+    <input type="date" id="date" required>
+    <input type="time" id="timeIn" required>
+    <input type="time" id="timeOut" required>
+    <button type="submit">Add</button>
+</form>
+
+<div class="controls">
+    <input type="text" id="search" placeholder="Search by date">
+    <button onclick="sortRecords()">Sort by Date</button>
+</div>
+
+<!-- Progress -->
+<div class="progress-container">
+    <div id="progressBar"></div>
+</div>
+<p id="progressText"></p>
+
+<table>
+    <thead>
+        <tr>
+            <th>Date</th>
+            <th>Time In</th>
+            <th>Time Out</th>
+            <th>Hours</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+</table>
+
+<div class="total">
+    Total Hours: <span id="totalHours">0</span>
+</div>
+
+<div class="remaining">
+    Remaining Hours: <span id="remainingHours">0</span>
+</div>
+
+<!-- Pagination -->
+<div class="pagination">
+    <button onclick="prevPage()">Prev</button>
+    <span id="pageInfo">Page 1 / 1</span>
+    <button onclick="nextPage()">Next</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

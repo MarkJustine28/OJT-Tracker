@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Setup OJT Hours</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Set Required OJT Hours</h2>
+
+<div class="setup-box">
+    <input type="number" id="requiredHours" placeholder="Enter required hours (e.g. 500)">
+    <br>
+    <button onclick="saveHours()">Start Tracking</button>
+</div>
+
+<script>
+function saveHours() {
+    let hours = document.getElementById("requiredHours").value;
+
+    if (!hours || hours <= 0) {
+        alert("Please enter valid hours");
+        return;
+    }
+
+    localStorage.setItem("requiredHours", hours);
+    window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

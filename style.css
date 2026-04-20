@@ -1,0 +1,223 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+    background: #eef2f7;
+    color: #333;
+}
+
+/* ================= HEADER ================= */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+/* ================= FORM ================= */
+form, .controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input, select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    min-width: 180px;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #007bff;
+}
+
+/* ================= BUTTONS ================= */
+button {
+    padding: 10px 14px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s ease;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+.reset-btn {
+    position: absolute;
+    right: 30px;
+    top: 20px;
+    background: #dc3545;
+}
+
+.reset-btn:hover {
+    background: #a71d2a;
+}
+
+/* ================= TABLE ================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+th {
+    background: #007bff;
+    color: white;
+    font-weight: 600;
+}
+
+tr:hover {
+    background: #f5f9ff;
+}
+
+/* ================= TOTALS ================= */
+.total, .remaining {
+    text-align: right;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.remaining {
+    color: #dc3545;
+}
+
+/* ================= PROGRESS BAR ================= */
+.progress-container {
+    width: 100%;
+    height: 22px;
+    background: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+#progressBar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #28a745, #20c997);
+    transition: width 0.3s ease;
+}
+
+#progressText {
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* ================= PAGINATION ================= */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+    gap: 10px;
+}
+
+.pagination button {
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+/* ================= SETUP PAGE ================= */
+.setup-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    margin: 100px auto;
+    padding: 30px;
+    width: 320px;
+
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+
+    gap: 15px;
+}
+
+/* Bigger title spacing just for setup feel */
+body > h2 {
+    margin-top: 40px;
+}
+
+/* Input styling (inherits global, but enhanced here) */
+.setup-box input {
+    width: 100%;
+    padding: 12px;
+    text-align: center;
+    font-size: 16px;
+
+    border: 1px solid #ccc;
+    border-radius: 8px;
+
+    transition: 0.2s;
+}
+
+.setup-box input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 6px rgba(0,123,255,0.3);
+}
+
+/* Button refinement inside setup */
+.setup-box button {
+    width: 100%;
+    font-size: 15px;
+    padding: 11px;
+    border-radius: 8px;
+}
+
+.setup-box button:active {
+    transform: scale(0.97);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+
+    form, .controls {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    input, select {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .reset-btn {
+        position: static;
+        display: block;
+        margin: 0 auto 10px auto;
+    }
+}
